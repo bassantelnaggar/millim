@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "millim",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "d1_databases": [
+    // the deploy button fills in the id; by hand: npx wrangler d1 create millim-db, and paste the id it prints
+    { "binding": "DB", "database_name": "millim-db", "database_id": "d1fb028f-9595-41d7-ac2a-5e4fe9735241", "migrations_dir": "migrations" }
+  ],
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  // hourly: the Worker fetches share prices at the market's closing hour from the setup (Settings → More settings → Share prices)
+  "triggers": { "crons": ["0 * * * *"] },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,33 @@
+{
+  "changes": [
+    {
+      "version": 3,
+      "date": "2026-12-29",
+      "what": [
+        "Three new categories: Education, Travel, and Beauty & Care",
+        "Airlines, hotels and booking sites, courses, and cosmetics shops go there by themselves"
+      ]
+    },
+    {
+      "version": 2,
+      "date": "2026-12-29",
+      "what": [
+        "Bank messages and statements are read more carefully, and anything unsure is asked",
+        "You can undo a change to a payment",
+        "Two payments made at the same moment, or late messages, are never lost",
+        "Works on iPhones from before iOS 18.2, and understands Arabic digits",
+        "A better widget: to get it, copy its code again from Settings, iPhone shortcut"
+      ]
+    },
+    {
+      "version": 1,
+      "date": "2026-12-28",
+      "what": [
+        "Update Millim from Settings, in one tap",
+        "A credit card page: what's due, the next bill so far, and your installments",
+        "Places group by themselves, and you can name them one tap each",
+        "Download a copy of your data, and restore it"
+      ]
+    }
+  ]
+}
